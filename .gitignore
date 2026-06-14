@@ -1,0 +1,59 @@
+# ─── OS / editor junk ───────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+Thumbs.db
+*.swp
+
+# ─── Secrets & environment ──────────────────────────────────────────
+# Real secrets live only in application/.env (see application/.env.example)
+application/.env
+.env
+.env.*
+!.env.example
+
+# ─── Database dumps ─────────────────────────────────────────────────
+# The full dump contains live API keys + customer PII — never commit it.
+# The sanitized, data-free schema lives in database/schema.sql instead.
+lms_upcarrera.sql
+*.sql.gz
+*.dump
+*.mwb.bak
+
+# ─── Logs ───────────────────────────────────────────────────────────
+error_log
+**/error_log
+application/writable/logs/*
+!application/writable/logs/index.html
+application/writable/debugbar/*
+!application/writable/debugbar/index.html
+
+# ─── CodeIgniter writable runtime ───────────────────────────────────
+# cache / session / uploaded files (uploads may contain student PII)
+application/writable/cache/*
+!application/writable/cache/index.html
+application/writable/session/*
+!application/writable/session/index.html
+application/writable/uploads/*
+!application/writable/uploads/index.html
+
+# ─── Public uploads (user-submitted files / PII) ────────────────────
+uploads/*
+!uploads/index.html
+!uploads/.gitkeep
+
+# ─── Backups / archives / stray copies ──────────────────────────────
+*.zip
+*.bak
+*.php_
+*.php__
+*.orig
+
+# ─── Dependencies (install via composer / npm) ──────────────────────
+vendor/
+node_modules/
+
+# ─── Local analysis artifacts ───────────────────────────────────────
+# Internal architecture/security notes — quote real secret values and a
+# live-system vulnerability roadmap. Keep local; never publish.
+CODEBASE_GUIDE.md
+.upcarrera_explore_findings.json

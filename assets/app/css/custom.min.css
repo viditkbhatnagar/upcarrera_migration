@@ -1,0 +1,110 @@
+.btn-md{
+    padding: 7px 10px;
+    min-width: 100px;
+}
+.btn-save{
+    min-width: 100px;
+}
+/*.nav-item:hover > .nav-link{*/
+    /*opacity:0.5!important;*/
+/*    background-color:#093154!important;*/
+    /*border-radius:0px 33px 33px 0px;*/
+/*}*/
+/*# sourceMappingURL=custom.min.css.map */
+
+/* styles added by srs*/
+
+.btn{
+    border-radius: 2.5em;
+}
+
+.navbar-menu{
+    background-color: #fff;
+    border-right: #fff;
+}
+
+/*.navbar-menu .navbar-nav .nav-link.active, .navbar-menu .navbar-nav .nav-link{*/
+/*    color: #000;*/
+/*}*/
+
+/*.navbar-menu .navbar-nav .nav-link[data-bs-toggle=collapse][aria-expanded=true] {*/
+/*     color: #888; */
+/*}*/
+/*.navbar-menu .navbar-nav .nav-link[data-bs-toggle=collapse][aria-expanded=false] {*/
+/*     color: #888; */
+/*}*/
+
+/*.navbar-menu .navbar-nav .nav-sm .nav-link {*/
+/*    color:#000;*/
+/*}*/
+/*.navbar-menu .navbar-nav .nav-link.active:hover, .navbar-menu .navbar-nav .nav-sm .nav-link:hover{*/
+/*    color: #fff;*/
+/*}*/
+
+.navbar-header{
+    background-color: #006943;
+}
+@media (min-width: 768px) {
+    .topbar-user {
+        background-color: #2d2e067d;
+        
+    }
+}
+
+.navbar-header .user-name-text {
+    /* color: var(--vz-header-item-color); */
+    color: #fff;
+    
+}
+
+.navbar-brand-box{
+    background-color: #006943 !important;
+}
+
+.navbar-menu .navbar-nav .nav-link.active {
+     /*color: var(--vz-vertical-menu-item-active-color); */
+        /*background-color: #183267;*/
+        color: #006943 !important;
+        font-weight: 500;
+}
+
+/*.navbar-menu .navbar-nav .nav-sm {*/
+/*     padding-left: 0; */
+/*}*/
+.navbar-menu .navbar-nav .nav-sm .nav-item a {
+     padding-left: 1.75rem; 
+}
+.navbar-menu .navbar-nav .nav-link:hover {
+     color: #006943; 
+     font-weight: 500;
+}
+
+/*.page-title-box, .simplebar-content-wrapper{*/
+/*    background-color:#F4F0D3;*/
+/*}*/
+
+.btn-primary{
+    background-color: #006943;
+    border-color: #006943;
+}
+.btn-outline-primary{
+    border-color: #006943;
+    color: #000;
+}
+.btn-outline-primary:hover{
+    border-color: #006943;
+    background-color: #006943;
+    color: #fff;
+}
+.btn-primary:hover{
+    background-color: #F4F0D3;
+    border-color: #F4F0D3;
+    color: #000;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    background-color: #006943 !important;
+}
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+        color: #ffffff !important;
+}
